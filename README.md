@@ -43,10 +43,8 @@ Aquí puedes ver las aplicaciones que he desarrollado, donde aplico mis conocimi
 
 ### 📈 Mis Estadísticas de GitHub
 
-![Mis estadísticas de GitHub](https://vercel.app)
-![Lenguajes más usados](https://vercel.app)
-
-*(Nota: Recuerda cambiar "TU_USUARIO_DE_GITHUB" en los enlaces anteriores por tu nombre de usuario real de GitHub para que carguen tus datos).*
+![Mis estadísticas de GitHub](Proximamente)
+![Lenguajes más usados](Proximamente)
 
 ---
 
