@@ -43,7 +43,7 @@ Aquí puedes ver las aplicaciones que he desarrollado, donde aplico mis conocimi
 
 ### 📈 Mis Estadísticas de GitHub
 
-![Mis estadísticas de GitHub]([Proximamente](https:// github-readme-stats . vercel . app /api?username=MARIO1812&show_icons=true&theme=radial&locale=es))
+![Estadísticas](https:// github-readme-stats . vercel . app /api?username=prueba123&show_icons=true&theme=radial&locale=es)
 ![Lenguajes más usados]([Proximamente](https:// github-readme-stats . vercel . app /api/top-langs/?username=MARIO1812&layout=compact&theme=radial&locale=es))
 
 ---
