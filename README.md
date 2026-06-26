@@ -43,8 +43,8 @@ Aquí puedes ver las aplicaciones que he desarrollado, donde aplico mis conocimi
 
 ### 📈 Mis Estadísticas de GitHub
 
-![Estadísticas](https:// github-readme-stats . vercel . app /api?username=prueba123&show_icons=true&theme=radial&locale=es)
-![Lenguajes](https:// github-readme-stats . vercel . app /api/top-langs/?username=prueba123&layout=compact&theme=radial&locale=es)
+![Estadísticas](https://github-readme-stats.vercel.app/api?username=prueba123&show_icons=true&theme=radial&locale=es)
+![Lenguajes](https://github-readme-stats.vercel.app/api/top-langs/?username=prueba123&layout=compact&theme=radial&locale=es)
 
 ---
 
