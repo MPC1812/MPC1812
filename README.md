@@ -1,4 +1,4 @@
-# ¡Hola! Soy un Perfil Híbrido: Soporte Técnico IT & Desarrollador Web (DAW) 🚀
+# ¡Hola! Soy un Perfil Híbrido: Soporte Técnico IT & Desarrollador Web (DAW)
 
 Bienvenido/a a mi perfil de GitHub. Aquí encontrarás los proyectos y el código que desarrollo para dar soluciones tecnológicas reales, fusionando la solidez de la infraestructura de sistemas con el desarrollo web moderno.
 
