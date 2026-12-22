@@ -17,10 +17,10 @@ Bienvenido/a a mi perfil de GitHub. Aquí encontrarás los proyectos y el códig
 A lo largo de mi trayectoria técnica y académica he consolidado el dominio de las siguientes tecnologías:
 
 * **Desarrollo Web / Lenguajes:** HTML5, CSS3, JavaScript (ES6+), PHP, Java, Kotlin.
-* **Desarrollo Móvil:** Android SDK, Android Studio, XML, Material Design.
-* **Bases de Datos:** SQL (MySQL, PostgreSQL), Diseño Conceptual y Relacional.
+* **Desarrollo Móvil (Android):** Android SDK, Android Studio, XML, Material Design 3, Navigation Component, RecyclerView, Retrofit 2, Corrutinas, Glide, MPAndroidChart, Splash Screen API.
+* **Bases de Datos y Cloud:** SQL (MySQL, PostgreSQL), Firebase (Authentication, Cloud Firestore), SharedPreferences, Diseño Conceptual y Relacional.
 * **Sistemas e Infraestructura:** Administración de Sistemas (Windows/Linux), Redes LAN/WLAN, Despliegue de Aplicaciones, Hardware y Solución de Incidencias (Soporte Nivel 1 y 2).
-* **Metodologías y Herramientas:** Git, GitHub, Entornos de desarrollo integrados (IDE), Metodologías Ágiles.
+* **Metodologías y Herramientas:** Git, GitHub, Entornos de desarrollo integrados (IDE), Documentación KDoc, Metodologías Ágiles.
 
 ---
 
@@ -28,13 +28,13 @@ A lo largo de mi trayectoria técnica y académica he consolidado el dominio de 
 
 Aquí puedes ver las aplicaciones que he desarrollado, donde aplico mis conocimientos técnicos para resolver problemas del mundo real y consolidar mi formación en desarrollo:
 
-#### 🛸 [App Rick y Morty](https://github.com/MPC1812/tarea03_PuermaCortes_Mario) *(PMDM - Desarrollo Android)*
-* **Descripción:** Aplicación móvil nativa para Android desarrollada en Kotlin. Incluye pantallas de acceso (Login y Registro), gestión de navegación entre actividades, consumo de datos y personalización completa de recursos gráficos e iconos adaptativos.
-* **Tecnologías:** Kotlin, Android Studio, XML, Android SDK.
+#### 🛸 [Rick and Morty - Gestor de Episodios](https://github.com/MPC1812/tarea03_PuermaCortes_Mario) *(2º DAM - PMDM)*
+* **Descripción:** Aplicación móvil nativa para Android desarrollada en Kotlin que permite llevar el seguimiento de los 51 episodios de la serie. Incluye autenticación y aislamiento de datos por usuario mediante **Firebase Authentication** y **Cloud Firestore**, consumo paginado de API REST con **Retrofit** y corrutinas, selección múltiple en cuadrícula (`RecyclerView`), filtrado persistente con `SharedPreferences`, carga de personajes con **Glide** y estadísticas de progreso en tiempo real mediante gráficos circulares interactivos (**MPAndroidChart**).
+* **Tecnologías:** Kotlin, Firebase (Auth & Firestore), Retrofit 2, Corrutinas, RecyclerView, Glide, MPAndroidChart, Navigation Component.
 
-#### 🌸 [Kirby App](https://github.com/MPC1812/tarea02_PuermaCortes_Mario) *(PMDM - Desarrollo Android)*
-* **Descripción:** Aplicación móvil nativa temática de Kirby diseñada para Android. Enfocada en la estructuración de interfaces de usuario responsivas, gestión de eventos y componentes visuales nativos.
-* **Tecnologías:** Kotlin, Android Studio, XML, Android SDK.
+#### 🌸 [KirbyApp - Catálogo de Habilidades](https://github.com) *(2º DAM - PMDM)*
+* **Descripción:** Aplicación móvil nativa desarrollada bajo las directrices de **Material Design 3** que presenta un catálogo interactivo con 9 transformaciones de Kirby. Implementa listado dinámico (`RecyclerView` + `CardView`), navegación entre pantallas mediante `Intents`, soporte automático para **Tema Claro/Oscuro**, localización multiidioma nativa (Español/Inglés), `Splash Screen API` (Android 12+) y código documentado íntegramente en **KDoc**.
+* **Tecnologías:** Kotlin, Material Design 3, RecyclerView, XML Layouts, Splash Screen API, KDoc.
 
 #### 🔧 [Sistema de Gestión de Tickets - SAT Web](#) *(Proyecto Final de Grado DAW)*
 * **Descripción:** Aplicación web completa para la gestión integral de incidencias en un Servicio de Asistencia Técnica. Permite a los usuarios registrar problemas de hardware/software y a los técnicos administrar los estados de reparación. Fue mi proyecto de fin de grado, unificando mi experiencia IT desde 2007 con el desarrollo de software moderno.
