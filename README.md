@@ -28,7 +28,7 @@ A lo largo de mi trayectoria técnica y académica he consolidado el dominio de 
 
 Aquí puedes ver las aplicaciones que he desarrollado, donde aplico mis conocimientos técnicos para resolver problemas del mundo real y consolidar mi formación en desarrollo:
 
-#### 🛸 [App Rick y Morty]([https://github.com](https://github.com/MPC1812/tarea03_PuermaCortes_Mario)) *(PMDM - Desarrollo Android)*
+#### 🛸 [App Rick y Morty](https://github.com/MPC1812/tarea03_PuermaCortes_Mario) *(PMDM - Desarrollo Android)*
 * **Descripción:** Aplicación móvil nativa para Android desarrollada en Kotlin. Incluye pantallas de acceso (Login y Registro), gestión de navegación entre actividades, consumo de datos y personalización completa de recursos gráficos e iconos adaptativos.
 * **Tecnologías:** Kotlin, Android Studio, XML, Android SDK.
 
