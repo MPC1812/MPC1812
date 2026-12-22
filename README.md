@@ -1,13 +1,13 @@
-# ¡Hola! Soy un Perfil Híbrido: Soporte Técnico IT & Desarrollador Web (DAW)
+# ¡Hola! Soy un Perfil Híbrido: Soporte Técnico IT & Desarrollador Web y Multiplataforma
 
-Bienvenido/a a mi perfil de GitHub. Aquí encontrarás los proyectos y el código que desarrollo para dar soluciones tecnológicas reales, fusionando la solidez de la infraestructura de sistemas con el desarrollo web moderno.
+Bienvenido/a a mi perfil de GitHub. Aquí encontrarás los proyectos y el código que desarrollo para dar soluciones tecnológicas reales, fusionando la solidez de la infraestructura de sistemas con el desarrollo web y móvil moderno.
 
 ---
 
 ### 👨‍💻 Acerca de mí
 
 * 💼 **Soporte Técnico Senior:** Llevo desde 2007 en el sector de la informática (SAT en BEEP Jaén), diagnosticando y resolviendo incidencias de hardware, software, redes y servidores para particulares y empresas (PYMES).
-* 🎓 **Graduado en DAW (2026):** He titulado en el Grado Superior de Desarrollo de Aplicaciones Web a distancia con una **nota media de 8,08 en el expediente**, demostrando una alta capacidad de autogestión, disciplina y actualización constante.
+* 🎓 **Graduado en DAW (2026) y Estudiante de DAM:** Titulado en el Grado Superior de Desarrollo de Aplicaciones Web a distancia con una **nota media de 8,08 en el expediente**, y actualmente ampliando mi perfil en el desarrollo de aplicaciones multiplataforma.
 * 🌎 **Objetivo:** Busco incorporar mi veteranía en sistemas e infraestructura a equipos de desarrollo y soporte avanzado en Andalucía (Presencial, Híbrido o Remoto).
 
 ---
@@ -16,7 +16,8 @@ Bienvenido/a a mi perfil de GitHub. Aquí encontrarás los proyectos y el códig
 
 A lo largo de mi trayectoria técnica y académica he consolidado el dominio de las siguientes tecnologías:
 
-* **Desarrollo Web / Lenguajes:** HTML5, CSS3, JavaScript (ES6+), PHP, Java.
+* **Desarrollo Web / Lenguajes:** HTML5, CSS3, JavaScript (ES6+), PHP, Java, Kotlin.
+* **Desarrollo Móvil:** Android SDK, Android Studio, XML, Material Design.
 * **Bases de Datos:** SQL (MySQL, PostgreSQL), Diseño Conceptual y Relacional.
 * **Sistemas e Infraestructura:** Administración de Sistemas (Windows/Linux), Redes LAN/WLAN, Despliegue de Aplicaciones, Hardware y Solución de Incidencias (Soporte Nivel 1 y 2).
 * **Metodologías y Herramientas:** Git, GitHub, Entornos de desarrollo integrados (IDE), Metodologías Ágiles.
@@ -25,7 +26,15 @@ A lo largo de mi trayectoria técnica y académica he consolidado el dominio de 
 
 ### 📁 Proyectos Destacados
 
-Aquí puedes ver las aplicaciones que he desarrollado, donde aplico mis conocimientos técnicos para resolver problemas del mundo real y ayudar a digitalizar negocios:
+Aquí puedes ver las aplicaciones que he desarrollado, donde aplico mis conocimientos técnicos para resolver problemas del mundo real y consolidar mi formación en desarrollo:
+
+#### 🛸 [App Rick y Morty](https://github.com) *(PMDM - Desarrollo Android)*
+* **Descripción:** Aplicación móvil nativa para Android desarrollada en Kotlin. Incluye pantallas de acceso (Login y Registro), gestión de navegación entre actividades, consumo de datos y personalización completa de recursos gráficos e iconos adaptativos.
+* **Tecnologías:** Kotlin, Android Studio, XML, Android SDK.
+
+#### 🌸 [Kirby App](https://github.com) *(PMDM - Desarrollo Android)*
+* **Descripción:** Aplicación móvil nativa temática de Kirby diseñada para Android. Enfocada en la estructuración de interfaces de usuario responsivas, gestión de eventos y componentes visuales nativos.
+* **Tecnologías:** Kotlin, Android Studio, XML, Android SDK.
 
 #### 🔧 [Sistema de Gestión de Tickets - SAT Web](#) *(Proyecto Final de Grado DAW)*
 * **Descripción:** Aplicación web completa para la gestión integral de incidencias en un Servicio de Asistencia Técnica. Permite a los usuarios registrar problemas de hardware/software y a los técnicos administrar los estados de reparación. Fue mi proyecto de fin de grado, unificando mi experiencia IT desde 2007 con el desarrollo de software moderno.
@@ -52,5 +61,5 @@ Aquí puedes ver las aplicaciones que he desarrollado, donde aplico mis conocimi
 
 Estoy totalmente abierto a oportunidades laborales, proyectos colaborativos o simplemente a charlar sobre tecnología y sistemas.
 
-* 💼 [Mi Perfil de LinkedIn] https://www.linkedin.com/in/mario-puerma-cortés-4a6b07211
+* 💼 [Mi Perfil de LinkedIn](https://www.linkedin.com/in/mario-puerma-cort%C3%A9s-4a6b07211)
 * 📬 Puedes contactarme directamente a través de mi red profesional para revisar mi certificado de notas o mi trayectoria en detalle.
